@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+
+    <h2>Join Chat</h2>
+
+    <input
+        type="text"
+        id="usernameInput"
+        placeholder="Enter Username"
+    >
+
+    <select id="roomSelect">
+        <option value="General">General</option>
+        <option value="Coding">Coding</option>
+        <option value="Movies">Movies</option>
+        <option value="Sports">Sports</option>
+    </select>
+
+    <input
+        type="text"
+        id="newRoomInput"
+        placeholder="Create New Room"
+    >
+
+    <button id="createRoomBtn">
+        Create Room
+    </button>
+
+    <button id="joinBtn">
+        Join Chat
+    </button>
+
+</div>
+
+<div id="chat-screen" style="display:none;">
+
+    <div class="chat-container">
+
+        <h1>ChatApp</h1>
+
+        <h3 id="userCount">Online Users: 0</h3>
+
+        <p id="typingStatus"></p>
+
+        <h4 id="currentRoom"></h4>
+
+        <ul id="messages"></ul>
+
+        <div class="input-area">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type a message..."
+            >
+            <button id="sendBtn">
+                Send
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
